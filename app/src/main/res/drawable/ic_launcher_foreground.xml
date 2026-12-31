@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Crisp open exam sheet with top gold ribbon -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M31,26 L65,26 L77,38 L77,80 C77,82.2 75.2,84 73,84 L31,84 C28.8,84 27,82.2 27,80 L27,30 C27,27.8 28.8,26 31,26 Z" />
+    <!-- Folded corner accent -->
+    <path
+        android:fillColor="#CBD5E1"
+        android:pathData="M65,26 L77,38 L68,38 C66.3,38 65,36.7 65,35 Z" />
+    <!-- Gold exam header bar -->
+    <path
+        android:fillColor="#FFB300"
+        android:pathData="M34,34 L60,34 L60,40 L34,40 Z" />
+    <!-- Question lines on sheet -->
+    <path
+        android:fillColor="#1E293B"
+        android:pathData="M34,47 L66,47 L66,50.5 L34,50.5 Z" />
+    <path
+        android:fillColor="#334155"
+        android:pathData="M34,56 L62,56 L62,59.5 L34,59.5 Z" />
+    <path
+        android:fillColor="#64748B"
+        android:pathData="M34,65 L54,65 L54,68.5 L34,68.5 Z" />
+    <!-- Teal OMR bubble accents -->
+    <path
+        android:fillColor="#14B8A6"
+        android:pathData="M38,76 m-3.5,0 a3.5,3.5 0 1,0 7,0 a3.5,3.5 0 1,0 -7,0" />
+    <path
+        android:fillColor="#0D47A1"
+        android:pathData="M48,76 m-3.5,0 a3.5,3.5 0 1,0 7,0 a3.5,3.5 0 1,0 -7,0" />
+    <!-- Bold Gold Calligraphy Nib Badge -->
+    <path
+        android:fillColor="#FFB300"
+        android:pathData="M78,52 L84,58 L66,76 L58,78 L60,70 Z" />
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M60,70 L66,76 L58,78 Z" />
+</vector>

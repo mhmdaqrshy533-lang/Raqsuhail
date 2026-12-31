@@ -1,0 +1,6 @@
+{
+  "name": "الرقيم التربوي",
+  "description": "محرر الرَّقيم التربوي - أداة متكاملة لإنشاء وإخراج الامتحانات المدرسية باللغة العربية مع دعم النماذج (أ/ب)، القوالب العشرة، مفتاح الإجابة، وتصدير PDF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
